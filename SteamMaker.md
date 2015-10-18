@@ -17,4 +17,4 @@ Puedes descargar **SteamMaker** de "[aquí](https://github.com/moracabanas/Steam
 
 5. Ejecuta el archivo "SetSteamShell.vbs", se abrirá una ventana, selecciona la cuenta de usuario "Steam" que has creado y desmarca la casilla de la parte superior, se abre otra ventana. Deja la contraseña en blanco y pulsa aceptar en ambas ventanas.
 
-Listo, reinicia y tu ordenador iniciatá con steam.
+Listo, reinicia y tu ordenador iniciará con steam.
