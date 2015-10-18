@@ -1,7 +1,7 @@
 Bienvenido a la Wiki de SteamMaker!
 
 # ¿Qué es SteamMaker?
-SteamMaker es una forma sencilla de disfrutar de una videoconsola "Steam machine", la gracia es que está **basada en windows** y al contrario que en SteamOS, todos los juegos son compatibles. Con SteamMaker, sólo necesitas encender el ordenador y coger tu mando para jugar desde el sofá a tus juegos de steam.  
+SteamMaker es una forma sencilla de disfrutar de una videoconsola "Steam machine", la gracia es que está **basada en windows** y al contrario que en SteamOS, todos los juegos son compatibles. Con SteamMaker, sólo necesitas encender el ordenador y coger tu mando para jugar desde el sofá a tus juegos de steam. Los recursos innecesarios así como el Escritorio no se cargan. 
 Desde el punto de vista técnico, SteamMaker sustituye al shell de windows con la interfaz grafica de Steam en modo Bigpicture al arrancar el ordenador. Si sales de Steam, tendrás tu escritorio y toda la potencia de un ordenador, una gran ventaja frente a las consolas, que solo sirven para jugar.
 
 # Instrucciones de instalación
