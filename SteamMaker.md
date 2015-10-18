@@ -1,4 +1,3 @@
-Welcome to the SteamMaker wiki!
 
 Bienvenido a la Wiki de SteamMaker!
 
