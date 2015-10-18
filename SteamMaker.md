@@ -12,7 +12,7 @@ Puedes descargar **SteamMaker** de "[aquí](https://github.com/moracabanas/Steam
 
 2. Crea un usuario en tu ordenador llamado "Steam", sin escribir comillas, es importante que sea un usuario **local** se llame exactamente así respetando las mayusculas y minusculas. Debes crearlo **sin contraseña** y con **privilegios de administrador**. Puedes buscar en panel de control, opciones de usuarios...etc
 
-3 Inicia sesión en el nuevo usuario que has creado.
+3. Inicia sesión en el nuevo usuario que has creado.
 
 4. Copia esta carpeta en C:\ **sin cambiarle el nombre**. De otra manera no funcionará.
 
