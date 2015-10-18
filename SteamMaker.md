@@ -12,7 +12,7 @@ Puedes descargar **SteamMaker** de "[aquí](https://github.com/moracabanas/Steam
 
 3. Inicia sesión en el nuevo usuario que has creado.
 
-4. Copia esta carpeta en C:\ **sin cambiarle el nombre**. De otra manera no funcionará.
+4. Copia la carpeta _source_ en C:\ **sin cambiarle el nombre**. De otra manera no funcionará.
 
 5. Ejecuta el archivo "SetSteamShell.vbs", se abrirá una ventana, selecciona la cuenta de usuario "Steam" que has creado y desmarca la casilla de la parte superior, se abre otra ventana. Deja la contraseña en blanco y pulsa aceptar en ambas ventanas.
 
