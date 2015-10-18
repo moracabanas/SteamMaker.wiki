@@ -1,3 +1,5 @@
+Welcome to the SteamMaker Wiki!
+
 # What is SteamMaker?
 Steam Maker is a simple way to enjoy a Windows-based game console "Steam Machine" and unlike SteamOS, all games are supported. With SteamMaker, you only need to turn on the computer to play from the couch your steam games. No mouse-keyboard required (but recommended).
 From technical point of view, SteamMaker replaces Windows shell with steam's GUI in BigPicture mode. If you exit Steam, you have your desktop and all the power of a computer, a great advantage over consoles, which only serve to play.
