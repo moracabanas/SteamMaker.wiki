@@ -1,8 +1,9 @@
 Bienvenido a la Wiki de SteamMaker!
 
 # ¿Qué es SteamMaker?
-SteamMaker es una forma sencilla de disfrutar de una videoconsola "Steam machine", la gracia es que está **basada en windows** y al contrario que en SteamOS, todos los juegos son compatibles. Con SteamMaker, sólo necesitas encender el ordenador y coger tu mando para jugar desde el sofá a tus juegos de steam. Los recursos innecesarios así como el Escritorio no se cargan. 
-Desde el punto de vista técnico, SteamMaker sustituye al shell de windows con la interfaz grafica de Steam en modo Bigpicture al arrancar el ordenador. Si sales de Steam, tendrás tu escritorio y toda la potencia de un ordenador, una gran ventaja frente a las consolas, que solo sirven para jugar.
+SteamMaker es una forma sencilla de conseguir una Steam Machine **basada en windows** y al contrario que en SteamOS, todos los juegos son compatibles. Con SteamMaker, sólo necesitas encender el ordenador y se cargará automáticamente lo imprescindible del sistema para presentar la interfaz BigPicture de Steam. Los recursos innecesarios así como el Escritorio no se cargan. El pc arranca directamente con la animación de Steam como una videoconsola.
+
+Desde el punto de vista técnico, SteamMaker crea un usuario nuevo para evitar problemas y sustituye en él al shell de windows por la interfaz grafica de Steam en modo Bigpicture al arrancar el ordenador y evita cargar el escritorio al arranque del ordenador. Tambien hace uso de netplwiz para cambiar el autologin a la nueva cuenta al arrancar el ordenador. Al salir de Steam desde el menú, un proceso en espera te devuelve al selector de usuarios para que puedas cargar tu usuario de siempre y tu escritorio con toda la potencia de un ordenador.
 
 # Instrucciones de instalación
 En primer lugar **_debes tener instalado Steam_**, puedes descargarlo desde la página oficial en "[este](http://store.steampowered.com/about/)" enlace.
@@ -17,4 +18,4 @@ Puedes descargar **SteamMaker** de "[aquí](https://github.com/moracabanas/Steam
 
 4. Ejecuta el archivo "SetSteamShell.vbs", se abrirá una ventana, selecciona la cuenta de usuario "Steam" que has creado y desmarca la casilla de la parte superior, se abre otra ventana. Deja la contraseña en blanco y pulsa aceptar en ambas ventanas.
 
-Listo, reinicia y tu ordenador iniciará con steam.
+Todo listo, reinicia y tu ordenador iniciará con steam.
